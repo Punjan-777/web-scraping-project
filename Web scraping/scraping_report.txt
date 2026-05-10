@@ -1,0 +1,17 @@
+============================================================
+WEB SCRAPING REPORT
+============================================================
+
+Date: 2026-05-06 13:17:51
+Target URL: https://books.toscrape.com
+Products Scraped: 60
+Average Price: ₹35.00
+Price Range: ₹12.84 - ₹57.31
+
+Top 5 Most Expensive Products:
+----------------------------------------
+  Slow States of Collapse: Poems: ₹57.31
+  Our Band Could Be Your Life: Scenes from the Ameri: ₹57.25
+  The Past Never Ends: ₹56.50
+  The Pioneer Woman Cooks: Dinnertime: Comfort Class: ₹56.41
+  The Secret of Dreadwillow Carse: ₹56.13
